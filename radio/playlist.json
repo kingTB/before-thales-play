@@ -1,0 +1,30 @@
+{
+ "dir": "radio",
+ "tracks": [
+  {
+   "f": "radio/buant-landing.mp3",
+   "t": "Buant Landing",
+   "d": "4:00"
+  },
+  {
+   "f": "radio/buantaya-put.mp3",
+   "t": "Buantaya put",
+   "d": "4:00"
+  },
+  {
+   "f": "radio/curious-motif.mp3",
+   "t": "Curious Motif",
+   "d": "4:00"
+  },
+  {
+   "f": "radio/forward-discovery.mp3",
+   "t": "Forward Discovery",
+   "d": "4:00"
+  },
+  {
+   "f": "radio/softly-happy.mp3",
+   "t": "Softly Happy",
+   "d": "4:00"
+  }
+ ]
+}
